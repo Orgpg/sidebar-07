@@ -29,7 +29,7 @@ import {
 // This is sample data.
 const data = {
   user: {
-    name: "shadcn",
+    name: "Orgpg",
     email: "m@example.com",
     avatar: "/avatars/shadcn.jpg",
   },
